@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 生成的文章产物
+*_wechat.html
+article_draft.md
+article_images/
+article_material.json
+
+# 密钥文件
+secret_youge_claude/
+secret-youge.md
+profile.json

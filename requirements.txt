@@ -1,0 +1,16 @@
+# gongzhonghao-youge 公众号助手 v1.2
+# Python 包依赖
+
+playwright>=1.40          # 信息图截图
+
+# 标准库即可运行核心功能（html 生成、图片下载）
+# 无额外 pip 包依赖
+
+# ---- 系统工具（需单独安装） ----
+# Playwright 浏览器：
+#   pip install playwright && playwright install chromium
+
+# ---- API Key（存放在 ~/secret_youge_claude/profile.json） ----
+# tavily_api_key          → Tavily 搜索素材（必需）
+# brave_search_api_key    → Brave 搜索备选（可选）
+# 注意：翻译/摘要/分析由 Agent 自身完成，无需 gemini_api_key
